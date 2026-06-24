@@ -2,8 +2,11 @@ Hi, I'm Maimoona 👋
 AI Automation Developer | CEH Certified | Web Developer 
 
 🔧 Currently building: AI-powered automation tools for businesses 
+
 🌱 Learning: n8n, LangChain, FastAPI 
+
 📍 Based in Rawalpindi, Pakistan 
+
 💼 Open to freelance projects
 
 <!--
