@@ -1,4 +1,10 @@
-## Hi there 👋
+Hi, I'm Maimoona 👋 
+AI Automation Developer | CEH Certified | Web Developer 
+
+🔧 Currently building: AI-powered automation tools for businesses 
+🌱 Learning: n8n, LangChain, FastAPI 
+📍 Based in Rawalpindi, Pakistan 
+💼 Open to freelance projects
 
 <!--
 **maimoonabibi/maimoonabibi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
